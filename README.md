@@ -31,5 +31,5 @@
 ---
 
 <p align="center">
-  <img src="learning-building.svg" alt="Learning by Building" width="600px" />
+  <img src="quote-banner.svg" alt="Learning by Building" width="600px" />
 </p>

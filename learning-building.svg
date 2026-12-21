@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 50" width="100%" height="50" role="img" aria-label="Learning by Building quote">
-  <title>Learning by Building — Alankrita Paul</title>
+  <title>Learning by Building — Alankrita Pal</title>
   <style>
     .quote-text {
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
@@ -13,6 +13,6 @@
   <rect width="100%" height="100%" fill="none" />
 
   <text x="350" y="32" text-anchor="middle" class="quote-text">
-    "Learning by Building" — Alankrita Paul
+    "Learning by Building" — Alankrita Pal
   </text>
 </svg>
