@@ -60,7 +60,7 @@
 
     <!-- Top Center: Small Caps (Large A & P, Smaller Capitals for rest), Stretched, Burgundy -->
     <g transform="translate(450, 108) scale(1.10, 1)">
-      <text x="0" y="0" text-anchor="middle" class="hero-name"><tspan class="cap-big">A</tspan><tspan class="cap-small">LANKRITA</tspan><tspan class="cap-big"> P</tspan><tspan class="paul-small" dx="-13">AUL</tspan></text>
+      <text x="0" y="0" text-anchor="middle" class="hero-name"><tspan class="cap-big">A</tspan><tspan class="cap-small">LANKRITA</tspan><tspan class="cap-big"> P</tspan><tspan class="paul-small" dx="-13">AL</tspan></text>
     </g>
 
     <!-- Middle Row Left: Microphone Symbol + Public Speaker -->
