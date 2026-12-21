@@ -7,7 +7,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const repoRoot = path.resolve(__dirname, '../..');
 
-const username = process.env.GITHUB_REPOSITORY_OWNER || 'AlankritaPaul';
+const username = process.env.GITHUB_REPOSITORY_OWNER || 'PalAlankrita';
 const githubToken = process.env.GITHUB_TOKEN || '';
 
 async function fetchLiveCellsFromHtml(user) {
