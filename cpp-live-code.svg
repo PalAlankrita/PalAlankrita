@@ -238,40 +238,40 @@
 
     <!-- C++ Lines -->
     <g clip-path="url(#clipLine1)">
-      <text x="68" y="84" class="code-text"><tspan fill="#c678dd" font-weight="800">#include</tspan> <tspan fill="#98c379">&lt;iostream&gt;</tspan></text>
+      <text x="68" y="84" class="code-text"><tspan fill="#c586c0">#include</tspan> <tspan fill="#a5d6ff">&lt;iostream&gt;</tspan></text>
     </g>
     <g clip-path="url(#clipLine2)">
-      <text x="68" y="110" class="code-text"><tspan fill="#c678dd" font-weight="800">#include</tspan> <tspan fill="#98c379">&lt;string&gt;</tspan></text>
+      <text x="68" y="110" class="code-text"><tspan fill="#c586c0">#include</tspan> <tspan fill="#a5d6ff">&lt;string&gt;</tspan></text>
     </g>
     <g clip-path="url(#clipLine3)">
-      <text x="68" y="136" class="code-text"><tspan fill="#c678dd" font-weight="800">using</tspan> <tspan fill="#c678dd" font-weight="800">namespace</tspan> <tspan fill="#e5c07b" font-weight="700">std</tspan><tspan fill="#abb2bf">;</tspan></text>
+      <text x="68" y="136" class="code-text"><tspan fill="#c586c0">using</tspan> <tspan fill="#ff7b72">namespace</tspan> <tspan fill="#4ec9b0">std</tspan><tspan fill="#d4d4d4">;</tspan></text>
     </g>
     <g clip-path="url(#clipLine5)">
-      <text x="68" y="188" class="code-text"><tspan fill="#c678dd" font-weight="800">int</tspan> <tspan fill="#61afef" font-weight="700">main</tspan><tspan fill="#abb2bf">() {</tspan></text>
+      <text x="68" y="188" class="code-text"><tspan fill="#ff7b72">int</tspan> <tspan fill="#d2a8ff">main</tspan><tspan fill="#ffd707">() {</tspan></text>
     </g>
     <g clip-path="url(#clipLine6)">
-      <text x="68" y="214" class="code-text"><tspan fill="#abb2bf">&#160;&#160;&#160;&#160;</tspan><tspan fill="#e5c07b" font-weight="700">string</tspan> <tspan fill="#ffffff" font-weight="500" letter-spacing="0.5px">programmer</tspan> <tspan fill="#56b6c2">=</tspan> <tspan fill="#98c379">"Detective"</tspan><tspan fill="#abb2bf">;</tspan></text>
+      <text x="68" y="214" class="code-text"><tspan fill="#d4d4d4">&#160;&#160;&#160;&#160;</tspan><tspan fill="#4ec9b0">string</tspan> <tspan fill="#e2e8f0" letter-spacing="0.45px">programmer</tspan> <tspan fill="#d4d4d4">=</tspan> <tspan fill="#a5d6ff">"Detective"</tspan><tspan fill="#d4d4d4">;</tspan></text>
     </g>
     <g clip-path="url(#clipLine7)">
-      <text x="68" y="240" class="code-text"><tspan fill="#abb2bf">&#160;&#160;&#160;&#160;</tspan><tspan fill="#e5c07b" font-weight="700">string</tspan><tspan fill="#56b6c2">*</tspan> <tspan fill="#e06c75">murderer</tspan> <tspan fill="#56b6c2">=</tspan> <tspan fill="#56b6c2">&amp;</tspan><tspan fill="#ffffff" font-weight="500" letter-spacing="0.5px">programmer</tspan><tspan fill="#abb2bf">;</tspan></text>
+      <text x="68" y="240" class="code-text"><tspan fill="#d4d4d4">&#160;&#160;&#160;&#160;</tspan><tspan fill="#4ec9b0">string</tspan><tspan fill="#d4d4d4">*</tspan> <tspan fill="#e2e8f0">murderer</tspan> <tspan fill="#d4d4d4">=</tspan> <tspan fill="#d4d4d4">&amp;</tspan><tspan fill="#e2e8f0" letter-spacing="0.45px">programmer</tspan><tspan fill="#d4d4d4">;</tspan></text>
     </g>
     <g clip-path="url(#clipLine9)">
-      <text x="68" y="292" class="code-text"><tspan fill="#abb2bf">&#160;&#160;&#160;&#160;</tspan><tspan fill="#c678dd" font-weight="800">if</tspan> <tspan fill="#abb2bf">(</tspan><tspan fill="#56b6c2">*</tspan><tspan fill="#e06c75">murderer</tspan> <tspan fill="#56b6c2">==</tspan> <tspan fill="#98c379">"Detective"</tspan><tspan fill="#abb2bf">) {</tspan></text>
+      <text x="68" y="292" class="code-text"><tspan fill="#d4d4d4">&#160;&#160;&#160;&#160;</tspan><tspan fill="#c586c0">if</tspan> <tspan fill="#da70d6">(</tspan><tspan fill="#d2a8ff">*</tspan><tspan fill="#e2e8f0">murderer</tspan> <tspan fill="#d2a8ff">==</tspan> <tspan fill="#a5d6ff">"Detective"</tspan><tspan fill="#da70d6">) {</tspan></text>
     </g>
     <g clip-path="url(#clipLine10)">
-      <text x="68" y="318" class="code-text"><tspan fill="#abb2bf">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan fill="#61afef" font-weight="700">cout</tspan> <tspan fill="#56b6c2">&lt;&lt;</tspan> <tspan fill="#98c379">"Debugging is like a crime movie"</tspan> <tspan fill="#56b6c2">&lt;&lt;</tspan> <tspan fill="#e5c07b" font-weight="700">endl</tspan><tspan fill="#abb2bf">;</tspan></text>
+      <text x="68" y="318" class="code-text"><tspan fill="#d4d4d4">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan fill="#d4d4d4">cout</tspan> <tspan fill="#d2a8ff">&lt;&lt;</tspan> <tspan fill="#a5d6ff">"Debugging is like a crime movie"</tspan> <tspan fill="#d2a8ff">&lt;&lt; endl</tspan><tspan fill="#d4d4d4">;</tspan></text>
     </g>
     <g clip-path="url(#clipLine11)">
-      <text x="68" y="344" class="code-text"><tspan fill="#abb2bf">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan fill="#61afef" font-weight="700">cout</tspan> <tspan fill="#56b6c2">&lt;&lt;</tspan> <tspan fill="#98c379">"where the </tspan><tspan fill="#bbf7d0" font-weight="500" letter-spacing="0.4px">programmer</tspan><tspan fill="#98c379"> is both the detective and the murderer."</tspan> <tspan fill="#56b6c2">&lt;&lt;</tspan> <tspan fill="#e5c07b" font-weight="700">endl</tspan><tspan fill="#abb2bf">;</tspan></text>
+      <text x="68" y="344" class="code-text"><tspan fill="#d4d4d4">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan fill="#d4d4d4">cout</tspan> <tspan fill="#d2a8ff">&lt;&lt;</tspan> <tspan fill="#a5d6ff">"where the </tspan><tspan fill="#bae6fd" letter-spacing="0.45px">programmer</tspan><tspan fill="#a5d6ff"> is both the detective and the murderer."</tspan> <tspan fill="#d2a8ff">&lt;&lt; endl</tspan><tspan fill="#d4d4d4">;</tspan></text>
     </g>
     <g clip-path="url(#clipLine12)">
-      <text x="68" y="370" class="code-text"><tspan fill="#abb2bf">&#160;&#160;&#160;&#160;</tspan><tspan fill="#abb2bf">}</tspan></text>
+      <text x="68" y="370" class="code-text"><tspan fill="#d4d4d4">&#160;&#160;&#160;&#160;</tspan><tspan fill="#da70d6">}</tspan></text>
     </g>
     <g clip-path="url(#clipLine14)">
-      <text x="68" y="422" class="code-text"><tspan fill="#abb2bf">&#160;&#160;&#160;&#160;</tspan><tspan fill="#c678dd" font-weight="800">return</tspan> <tspan fill="#d19a66">0</tspan><tspan fill="#abb2bf">;</tspan></text>
+      <text x="68" y="422" class="code-text"><tspan fill="#d4d4d4">&#160;&#160;&#160;&#160;</tspan><tspan fill="#c586c0">return</tspan> <tspan fill="#b5cea8">0</tspan><tspan fill="#d4d4d4">;</tspan></text>
     </g>
     <g clip-path="url(#clipLine15)">
-      <text x="68" y="448" class="code-text"><tspan fill="#abb2bf">}</tspan></text>
+      <text x="68" y="448" class="code-text"><tspan fill="#ffd707">}</tspan></text>
     </g>
   </g>
 
