@@ -107,10 +107,9 @@ const rowH = 40;
 const startY = 82;
 const H = startY + (langs.length - 1) * rowH + 34;
 
-const trackX = 305;
-const trackW = 455;
+const trackX = 195;
+const trackW = 565;
 const trackH = 14;
-const pctX = 278;
 
 const gradDefs = [];
 const rowsSvg = [];
@@ -124,14 +123,12 @@ langs.forEach((lang, idx) => {
     </linearGradient>`);
 
   const cy = startY + idx * rowH;
-  const fillW = Math.max(14, Math.min(trackW, Math.round((lang.pct / 100) * trackW)));
-  const pctStr = `${lang.pct.toFixed(1)}%`;
+  const fillW = Math.max(16, Math.min(trackW, Math.round((lang.pct / 100) * trackW)));
 
-  rowsSvg.push(`  <!-- Row ${idx + 1}: ${escapeXml(lang.name)} (${pctStr}) -->
+  rowsSvg.push(`  <!-- Row ${idx + 1}: ${escapeXml(lang.name)} -->
   <g transform="translate(0, ${cy})">
     <circle cx="42" cy="0" r="6" fill="${pal.dot}" />
     <text x="64" y="5" class="lang-name">${escapeXml(lang.name)}</text>
-    <text x="${pctX}" y="5" text-anchor="end" class="lang-pct">${pctStr}</text>
     <rect x="${trackX}" y="${-trackH / 2}" width="${trackW}" height="${trackH}" rx="${trackH / 2}" fill="#1e293b" />
     <rect x="${trackX}" y="${-trackH / 2}" width="${fillW}" height="${trackH}" rx="${trackH / 2}" fill="url(#${gradId})" />
   </g>`);
@@ -171,12 +168,6 @@ ${gradDefs.join('\n')}
       font-weight: 600;
       fill: #f1f5f9;
     }
-    .lang-pct {
-      font-family: 'Fira Code', 'Consolas', 'Segoe UI', monospace;
-      font-size: 15.5px;
-      font-weight: 600;
-      fill: #cbd5e1;
-    }
   ]]></style>
 
   <!-- Card Container -->
@@ -199,6 +190,8 @@ ${gradDefs.join('\n')}
 ${rowsSvg.join('\n')}
 </svg>`;
 
-const outPath = path.join(repoRoot, 'most-used-languages.svg');
-fs.writeFileSync(outPath, svg, 'utf-8');
-console.log(`Successfully wrote ${outPath}`);
+const outPathPrimary = path.join(repoRoot, 'used-languages.svg');
+const outPathCompat = path.join(repoRoot, 'most-used-languages.svg');
+fs.writeFileSync(outPathPrimary, svg, 'utf-8');
+fs.writeFileSync(outPathCompat, svg, 'utf-8');
+console.log(`Successfully wrote ${outPathPrimary} and ${outPathCompat}`);
