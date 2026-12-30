@@ -25,7 +25,7 @@
 
 <!-- Live Running Code & Sliding Terminal Output Animation -->
 <p align="center">
-  <img src="cpp-code-live.svg" alt="Live Running C++ Code" width="860px" />
+  <img src="cpp-live-card.svg" alt="Live Running C++ Code" width="860px" />
 </p>
 
 ---
