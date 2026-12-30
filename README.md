@@ -31,5 +31,5 @@
 ---
 
 <p align="center">
-  <img src="cipher-syntax.svg" alt="Cipher &amp; Syntax" width="600px" />
+  <img src="cipher-syntax-typewriter.svg" alt="Cipher &amp; Syntax" width="600px" />
 </p>
