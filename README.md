@@ -25,7 +25,7 @@
 
 <!-- Live Running Code & Sliding Terminal Output Animation -->
 <p align="center">
-  <img src="live-code.svg" alt="Live Running Python Code" width="800px" />
+  <img src="live-code-cpp.svg" alt="Live Running C++ Code" width="800px" />
 </p>
 
 ---
