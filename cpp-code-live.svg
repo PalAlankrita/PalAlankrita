@@ -1,0 +1,315 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 695" width="100%" height="695">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="ideBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1d" />
+      <stop offset="50%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#070a12" />
+    </linearGradient>
+
+    <!-- Glowing Border Gradient -->
+    <linearGradient id="ideBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="45%" stop-color="#818cf8" />
+      <stop offset="80%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+
+    <!-- Clip Paths for Live Typing Effect -->
+    <clipPath id="clipLine1">
+      <rect x="64" y="67" width="222" height="28" class="type-rect-1" />
+    </clipPath>
+    <clipPath id="clipLine2">
+      <rect x="64" y="95" width="201" height="28" class="type-rect-2" />
+    </clipPath>
+    <clipPath id="clipLine3">
+      <rect x="64" y="123" width="232" height="28" class="type-rect-3" />
+    </clipPath>
+    <clipPath id="clipLine5">
+      <rect x="64" y="179" width="149" height="28" class="type-rect-5" />
+    </clipPath>
+    <clipPath id="clipLine6">
+      <rect x="64" y="207" width="398" height="28" class="type-rect-6" />
+    </clipPath>
+    <clipPath id="clipLine7">
+      <rect x="64" y="235" width="388" height="28" class="type-rect-7" />
+    </clipPath>
+    <clipPath id="clipLine9">
+      <rect x="64" y="291" width="388" height="28" class="type-rect-9" />
+    </clipPath>
+    <clipPath id="clipLine10">
+      <rect x="64" y="319" width="627" height="28" class="type-rect-10" />
+    </clipPath>
+    <clipPath id="clipLine11">
+      <rect x="64" y="347" width="832" height="28" class="type-rect-11" />
+    </clipPath>
+    <clipPath id="clipLine12">
+      <rect x="64" y="375" width="76" height="28" class="type-rect-12" />
+    </clipPath>
+    <clipPath id="clipLine14">
+      <rect x="64" y="431" width="159" height="28" class="type-rect-14" />
+    </clipPath>
+    <clipPath id="clipLine15">
+      <rect x="64" y="459" width="50" height="28" class="type-rect-15" />
+    </clipPath>
+
+    <filter id="ideGlow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#38bdf8" flood-opacity="0.3" />
+    </filter>
+  </defs>
+
+  <style><![CDATA[
+    .code-text {
+      font-family: 'Fira Code', 'Consolas', 'Courier New', monospace;
+      font-size: 16.2px;
+      letter-spacing: 0.25px;
+    }
+    .line-num {
+      font-family: 'Fira Code', 'Consolas', monospace;
+      font-size: 14.5px;
+      fill: #475569;
+      user-select: none;
+    }
+    .output-font {
+      font-family: 'Fira Code', 'Consolas', 'Courier New', monospace;
+      letter-spacing: 0.45px;
+    }
+
+    /* Total Loop Duration: 36 Seconds (Steady, slower line-by-line typing) */
+    @keyframes type1 {
+      0% { transform: scaleX(0); }
+      3.97%, 96% { transform: scaleX(1); }
+      98.5%, 100% { transform: scaleX(0); }
+    }
+    @keyframes type2 {
+      0%, 4.31% { transform: scaleX(0); }
+      7.86%, 96% { transform: scaleX(1); }
+      98.5%, 100% { transform: scaleX(0); }
+    }
+    @keyframes type3 {
+      0%, 8.17% { transform: scaleX(0); }
+      12.34%, 96% { transform: scaleX(1); }
+      98.5%, 100% { transform: scaleX(0); }
+    }
+    @keyframes type5 {
+      0%, 12.7% { transform: scaleX(0); }
+      15.63%, 96% { transform: scaleX(1); }
+      98.5%, 100% { transform: scaleX(0); }
+    }
+    @keyframes type6 {
+      0%, 15.88% { transform: scaleX(0); }
+      22.56%, 96% { transform: scaleX(1); }
+      98.5%, 100% { transform: scaleX(0); }
+    }
+    @keyframes type7 {
+      0%, 23.14% { transform: scaleX(0); }
+      29.61%, 96% { transform: scaleX(1); }
+      98.5%, 100% { transform: scaleX(0); }
+    }
+    @keyframes type9 {
+      0%, 30.17% { transform: scaleX(0); }
+      36.64%, 96% { transform: scaleX(1); }
+      98.5%, 100% { transform: scaleX(0); }
+    }
+    @keyframes type10 {
+      0%, 37.21% { transform: scaleX(0); }
+      47.64%, 96% { transform: scaleX(1); }
+      98.5%, 100% { transform: scaleX(0); }
+    }
+    @keyframes type11 {
+      0%, 48.55% { transform: scaleX(0); }
+      65.04%, 96% { transform: scaleX(1); }
+      98.5%, 100% { transform: scaleX(0); }
+    }
+    @keyframes type12 {
+      0%, 66.47% { transform: scaleX(0); }
+      69.39%, 96% { transform: scaleX(1); }
+      98.5%, 100% { transform: scaleX(0); }
+    }
+    @keyframes type14 {
+      0%, 69.65% { transform: scaleX(0); }
+      72.57%, 96% { transform: scaleX(1); }
+      98.5%, 100% { transform: scaleX(0); }
+    }
+    @keyframes type15 {
+      0%, 72.82% { transform: scaleX(0); }
+      75.75%, 96% { transform: scaleX(1); }
+      98.5%, 100% { transform: scaleX(0); }
+    }
+
+    .type-rect-1 { transform-origin: 64px 0; animation: type1 36s infinite linear; }
+    .type-rect-2 { transform-origin: 64px 0; animation: type2 36s infinite linear; }
+    .type-rect-3 { transform-origin: 64px 0; animation: type3 36s infinite linear; }
+    .type-rect-5 { transform-origin: 64px 0; animation: type5 36s infinite linear; }
+    .type-rect-6 { transform-origin: 64px 0; animation: type6 36s infinite linear; }
+    .type-rect-7 { transform-origin: 64px 0; animation: type7 36s infinite linear; }
+    .type-rect-9 { transform-origin: 64px 0; animation: type9 36s infinite linear; }
+    .type-rect-10 { transform-origin: 64px 0; animation: type10 36s infinite linear; }
+    .type-rect-11 { transform-origin: 64px 0; animation: type11 36s infinite linear; }
+    .type-rect-12 { transform-origin: 64px 0; animation: type12 36s infinite linear; }
+    .type-rect-14 { transform-origin: 64px 0; animation: type14 36s infinite linear; }
+    .type-rect-15 { transform-origin: 64px 0; animation: type15 36s infinite linear; }
+
+    /* Output Slides Down Gently from Top to Down */
+    @keyframes slideDownLine1 {
+      0%, 77% {
+        opacity: 0;
+        transform: translateY(-22px);
+      }
+      81%, 96% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      98.5%, 100% {
+        opacity: 0;
+        transform: translateY(-22px);
+      }
+    }
+
+    @keyframes slideDownLine2 {
+      0%, 82% {
+        opacity: 0;
+        transform: translateY(-22px);
+      }
+      86%, 96% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      98.5%, 100% {
+        opacity: 0;
+        transform: translateY(-22px);
+      }
+    }
+
+    .anim-out-1 { animation: slideDownLine1 36s infinite cubic-bezier(0.16, 1, 0.3, 1); }
+    .anim-out-2 { animation: slideDownLine2 36s infinite cubic-bezier(0.16, 1, 0.3, 1); }
+
+    /* Blinking Terminal Cursor */
+    @keyframes blinkCursor {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+    .cursor {
+      animation: blinkCursor 0.9s infinite;
+      fill: #34d399;
+    }
+  ]]></style>
+
+  <!-- Big Window Container -->
+  <rect x="2" y="2" width="916" height="691" rx="18" fill="url(#ideBg)" stroke="url(#ideBorder)" stroke-width="2.5" filter="url(#ideGlow)" />
+
+  <!-- Window Header -->
+  <g>
+    <!-- macOS Dots -->
+    <circle cx="32" cy="28" r="7" fill="#f43f5e" />
+    <circle cx="56" cy="28" r="7" fill="#fbbf24" />
+    <circle cx="80" cy="28" r="7" fill="#10b981" />
+
+    <!-- Active Tab -->
+    <rect x="115" y="12" width="150" height="32" rx="8" fill="#1e293b" />
+    <circle cx="134" cy="28" r="4" fill="#38bdf8" />
+    <text x="148" y="33" font-family="'Fira Code', monospace" font-size="13.5" font-weight="700" fill="#f1f5f9">main.cpp</text>
+
+    <!-- Header Status -->
+    <text x="880" y="32" text-anchor="end" font-family="'Fira Code', monospace" font-size="12.5" font-weight="600" fill="#64748b">C++ 17</text>
+  </g>
+
+  <!-- Header Divider -->
+  <line x1="2" y1="52" x2="918" y2="52" stroke="#1e293b" stroke-width="1.8" />
+
+  <!-- Code Section (Live Animated Typing at a Natural, Relaxed Pace) -->
+  <g transform="translate(8, 2)">
+    <!-- Line Numbers -->
+    <text x="36" y="86" text-anchor="end" class="line-num">1</text>
+    <text x="36" y="114" text-anchor="end" class="line-num">2</text>
+    <text x="36" y="142" text-anchor="end" class="line-num">3</text>
+    <text x="36" y="170" text-anchor="end" class="line-num">4</text>
+    <text x="36" y="198" text-anchor="end" class="line-num">5</text>
+    <text x="36" y="226" text-anchor="end" class="line-num">6</text>
+    <text x="36" y="254" text-anchor="end" class="line-num">7</text>
+    <text x="36" y="282" text-anchor="end" class="line-num">8</text>
+    <text x="36" y="310" text-anchor="end" class="line-num">9</text>
+    <text x="36" y="338" text-anchor="end" class="line-num">10</text>
+    <text x="36" y="366" text-anchor="end" class="line-num">11</text>
+    <text x="36" y="394" text-anchor="end" class="line-num">12</text>
+    <text x="36" y="422" text-anchor="end" class="line-num">13</text>
+    <text x="36" y="450" text-anchor="end" class="line-num">14</text>
+    <text x="36" y="478" text-anchor="end" class="line-num">15</text>
+
+    <!-- C++ Lines -->
+    <g clip-path="url(#clipLine1)">
+      <text x="64" y="86" class="code-text"><tspan fill="#c586c0">#include</tspan> <tspan fill="#a5d6ff">&lt;iostream&gt;</tspan></text>
+    </g>
+    <g clip-path="url(#clipLine2)">
+      <text x="64" y="114" class="code-text"><tspan fill="#c586c0">#include</tspan> <tspan fill="#a5d6ff">&lt;string&gt;</tspan></text>
+    </g>
+    <g clip-path="url(#clipLine3)">
+      <text x="64" y="142" class="code-text"><tspan fill="#c586c0">using</tspan> <tspan fill="#ff7b72">namespace</tspan> <tspan fill="#4ec9b0">std</tspan><tspan fill="#d4d4d4">;</tspan></text>
+    </g>
+    <g clip-path="url(#clipLine5)">
+      <text x="64" y="198" class="code-text"><tspan fill="#ff7b72">int</tspan> <tspan fill="#d2a8ff">main</tspan><tspan fill="#ffd707">() {</tspan></text>
+    </g>
+    <g clip-path="url(#clipLine6)">
+      <text x="64" y="226" class="code-text"><tspan fill="#d4d4d4">&#160;&#160;&#160;&#160;</tspan><tspan fill="#4ec9b0">string</tspan> <tspan fill="#e2e8f0" letter-spacing="0.45px">programmer</tspan> <tspan fill="#d4d4d4">=</tspan> <tspan fill="#a5d6ff">"Detective"</tspan><tspan fill="#d4d4d4">;</tspan></text>
+    </g>
+    <g clip-path="url(#clipLine7)">
+      <text x="64" y="254" class="code-text"><tspan fill="#d4d4d4">&#160;&#160;&#160;&#160;</tspan><tspan fill="#4ec9b0">string</tspan><tspan fill="#d4d4d4">*</tspan> <tspan fill="#e2e8f0">murderer</tspan> <tspan fill="#d4d4d4">=</tspan> <tspan fill="#d4d4d4">&amp;</tspan><tspan fill="#e2e8f0" letter-spacing="0.45px">programmer</tspan><tspan fill="#d4d4d4">;</tspan></text>
+    </g>
+    <g clip-path="url(#clipLine9)">
+      <text x="64" y="310" class="code-text"><tspan fill="#d4d4d4">&#160;&#160;&#160;&#160;</tspan><tspan fill="#c586c0">if</tspan> <tspan fill="#da70d6">(</tspan><tspan fill="#d2a8ff">*</tspan><tspan fill="#e2e8f0">murderer</tspan> <tspan fill="#d2a8ff">==</tspan> <tspan fill="#a5d6ff">"Detective"</tspan><tspan fill="#da70d6">) {</tspan></text>
+    </g>
+    <g clip-path="url(#clipLine10)">
+      <text x="64" y="338" class="code-text"><tspan fill="#d4d4d4">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan fill="#d4d4d4">cout</tspan> <tspan fill="#d2a8ff">&lt;&lt;</tspan> <tspan fill="#a5d6ff">"Debugging is like a crime movie"</tspan> <tspan fill="#d2a8ff">&lt;&lt; endl</tspan><tspan fill="#d4d4d4">;</tspan></text>
+    </g>
+    <g clip-path="url(#clipLine11)">
+      <text x="64" y="366" class="code-text"><tspan fill="#d4d4d4">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan><tspan fill="#d4d4d4">cout</tspan> <tspan fill="#d2a8ff">&lt;&lt;</tspan> <tspan fill="#a5d6ff">"where the </tspan><tspan fill="#bae6fd" letter-spacing="0.45px">programmer</tspan><tspan fill="#a5d6ff"> is both the detective and the murderer."</tspan> <tspan fill="#d2a8ff">&lt;&lt; endl</tspan><tspan fill="#d4d4d4">;</tspan></text>
+    </g>
+    <g clip-path="url(#clipLine12)">
+      <text x="64" y="394" class="code-text"><tspan fill="#d4d4d4">&#160;&#160;&#160;&#160;</tspan><tspan fill="#da70d6">}</tspan></text>
+    </g>
+    <g clip-path="url(#clipLine14)">
+      <text x="64" y="450" class="code-text"><tspan fill="#d4d4d4">&#160;&#160;&#160;&#160;</tspan><tspan fill="#c586c0">return</tspan> <tspan fill="#b5cea8">0</tspan><tspan fill="#d4d4d4">;</tspan></text>
+    </g>
+    <g clip-path="url(#clipLine15)">
+      <text x="64" y="478" class="code-text"><tspan fill="#ffd707">}</tspan></text>
+    </g>
+  </g>
+
+  <!-- Terminal Divider -->
+  <line x1="2" y1="496" x2="918" y2="496" stroke="#1e293b" stroke-width="1.8" />
+
+  <!-- Output Terminal Box (Always Visible Screen, Output Slides In from Top to Down) -->
+  <g>
+    <!-- Terminal Screen Background -->
+    <rect x="24" y="514" width="872" height="158" rx="12" fill="#060911" stroke="#1e293b" stroke-width="1.5" />
+
+    <!-- Terminal Status Bar -->
+    <g transform="translate(44, 542)">
+      <text font-family="'Fira Code', monospace" font-size="12.5" font-weight="800" fill="#64748b" letter-spacing="1">
+        TERMINAL OUTPUT
+      </text>
+    </g>
+
+    <!-- Output Line 1: Output: Debugging is like a crime movie -->
+    <g transform="translate(44, 578)">
+      <g class="anim-out-1">
+        <text class="output-font" font-size="18.2" font-weight="500">
+          <tspan fill="#38bdf8" font-weight="800">Output: </tspan>
+          <tspan fill="#ffffff">Debugging is like a crime movie</tspan>
+        </text>
+      </g>
+    </g>
+
+    <!-- Output Line 2: where the programmer is both the detective and the murderer. -->
+    <g transform="translate(44, 618)">
+      <g class="anim-out-2">
+        <text class="output-font" font-size="18.2" font-weight="500" fill="#ffffff">
+          where the <tspan letter-spacing="0.7px">programmer</tspan> is both the detective and the murderer.
+        </text>
+      </g>
+    </g>
+
+    <!-- Active Terminal Blinking Prompt Cursor -->
+    <rect x="44" y="640" width="10" height="17" rx="2" class="cursor" />
+  </g>
+</svg>
