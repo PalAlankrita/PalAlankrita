@@ -30,6 +30,13 @@
 
 ---
 
+<!-- Most Used Languages Across All GitHub Repositories -->
+<p align="center">
+  <img src="most-used-languages.svg" alt="Most Used Languages" width="800px" />
+</p>
+
+---
+
 <p align="center">
   <img src="cipher-syntax-typewriter.svg" alt="Cipher &amp; Syntax" width="600px" />
 </p>
