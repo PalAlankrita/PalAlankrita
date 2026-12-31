@@ -30,6 +30,13 @@
 
 ---
 
+<!-- 3D Process of Creating Each Project Pipeline -->
+<p align="center">
+  <img src="dev-pipeline-3d.svg" alt="Process of Creating Each Project" width="860px" />
+</p>
+
+---
+
 <p align="center">
   <img src="cipher-syntax-typewriter.svg" alt="Cipher &amp; Syntax" width="600px" />
 </p>
