@@ -10,24 +10,69 @@
         animation: roadDashFlow 1.05s linear infinite;
       }
 
-      /* 2. Bulb On / Off Toggle Animation */
-      @keyframes bulbOnState {
-        0%, 42% { opacity: 1; transform: scale(1); }
-        52%, 88% { opacity: 0.04; transform: scale(0.92); }
-        96%, 100% { opacity: 1; transform: scale(1); }
+      /* 2. Bulb Light-to-Deep Yellow Glow + Extending/Retracting Sticks */
+      @keyframes bulbDeepPulse {
+        0%, 100% { opacity: 0.08; transform: scale(0.94); }
+        45%, 58% { opacity: 1; transform: scale(1.12); }
       }
-      @keyframes bulbOffGlass {
-        0%, 42% { opacity: 0; }
-        52%, 88% { opacity: 0.80; }
-        96%, 100% { opacity: 0; }
+      @keyframes bulbStickMove {
+        0%, 100% { stroke-dashoffset: 11; opacity: 0.12; }
+        45%, 58% { stroke-dashoffset: 0; opacity: 1; }
       }
-      .bulb-on {
+      .bulb-deep {
         transform-box: fill-box;
         transform-origin: center;
-        animation: bulbOnState 2.6s ease-in-out infinite;
+        animation: bulbDeepPulse 2.4s ease-in-out infinite;
       }
-      .bulb-off {
-        animation: bulbOffGlass 2.6s ease-in-out infinite;
+      .bulb-stick {
+        stroke-dasharray: 11;
+        animation: bulbStickMove 2.4s ease-in-out infinite;
+      }
+
+      /* 2b. Girl 3 Floating UI Wireframe Animations */
+      @keyframes uiRippleAnim {
+        0% { transform: scale(0.25); opacity: 0.9; }
+        75%, 100% { transform: scale(1.85); opacity: 0; }
+      }
+      @keyframes uiPillGlow {
+        0%, 100% { opacity: 0.25; }
+        45%, 55% { opacity: 0.95; }
+      }
+      @keyframes uiBarShimmer {
+        0%, 100% { transform: scaleX(0.45); opacity: 0.5; }
+        50% { transform: scaleX(1.0); opacity: 0.95; }
+      }
+      .ui-ripple {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: uiRippleAnim 2.0s ease-out infinite;
+      }
+      .ui-pill-1 { animation: uiPillGlow 2.4s ease-in-out infinite; }
+      .ui-pill-2 { animation: uiPillGlow 2.4s ease-in-out -1.2s infinite; }
+      .ui-bar {
+        transform-box: fill-box;
+        transform-origin: left center;
+        animation: uiBarShimmer 2.0s ease-in-out infinite;
+      }
+
+      /* 2c. Girl 4 White Analytics Tablet Animations */
+      @keyframes tabletBarGrow {
+        0%, 100% { transform: scaleY(0.48); }
+        50% { transform: scaleY(1.05); }
+      }
+      @keyframes tabletPieSpin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      .tab-bar {
+        transform-box: fill-box;
+        transform-origin: center bottom;
+        animation: tabletBarGrow 1.8s ease-in-out infinite;
+      }
+      .tab-pie {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: tabletPieSpin 6.5s linear infinite;
       }
 
       /* 3. Stage 5 Laptop Working Animations */
@@ -112,11 +157,17 @@
       <rect x="922" y="260" width="40" height="150" />
     </clipPath>
 
-    <radialGradient id="bulbGlowGrad" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#fef9c3" stop-opacity="0.95" />
-      <stop offset="38%" stop-color="#fde047" stop-opacity="0.72" />
-      <stop offset="72%" stop-color="#f59e0b" stop-opacity="0.26" />
-      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0" />
+    <radialGradient id="bulbLightGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fefce8" stop-opacity="0.90" />
+      <stop offset="45%" stop-color="#fef08a" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#fde047" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="bulbDeepGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fef08a" stop-opacity="0.98" />
+      <stop offset="38%" stop-color="#facc15" stop-opacity="0.88" />
+      <stop offset="72%" stop-color="#f59e0b" stop-opacity="0.42" />
+      <stop offset="100%" stop-color="#d97706" stop-opacity="0" />
     </radialGradient>
 
     <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -181,23 +232,83 @@
       <path d="M 0.0,305.3 L 8.0,306.1 L 16.0,307.6 L 24.0,310.1 L 32.0,313.8 L 40.0,318.7 L 48.0,324.7 L 56.0,331.6 L 64.0,339.1 L 72.0,346.6 L 80.0,353.9 L 88.0,360.4 L 96.0,365.9 L 104.0,370.2 L 112.0,373.1 L 120.0,374.9 L 128.0,375.5 L 136.0,375.1 L 144.0,374.0 L 152.0,372.2 L 160.0,369.9 L 168.0,367.1 L 176.0,363.8 L 184.0,359.8 L 192.0,355.3 L 200.0,350.2 L 208.0,344.4 L 216.0,338.3 L 224.0,332.0 L 232.0,325.9 L 240.0,320.1 L 248.0,315.0 L 256.0,310.9 L 264.0,307.8 L 272.0,305.7 L 280.0,304.7 L 288.0,304.3 L 296.0,304.5 L 304.0,304.9 L 312.0,305.3 L 320.0,305.7 L 328.0,305.9 L 336.0,306.1 L 344.0,306.5 L 352.0,307.3 L 360.0,309.0 L 368.0,311.6 L 376.0,315.5 L 384.0,320.5 L 392.0,326.6 L 400.0,333.6 L 408.0,341.1 L 416.0,348.6 L 424.0,355.8 L 432.0,362.2 L 440.0,367.6 L 448.0,371.7 L 456.0,374.5 L 464.0,376.1 L 472.0,376.6 L 480.0,376.1 L 488.0,374.9 L 496.0,373.0 L 504.0,370.7 L 512.0,367.8 L 520.0,364.4 L 528.0,360.4 L 536.0,355.8 L 544.0,350.6 L 552.0,344.8 L 560.0,338.6 L 568.0,332.3 L 576.0,326.2 L 584.0,320.5 L 592.0,315.5 L 600.0,311.5 L 608.0,308.6 L 616.0,306.7 L 624.0,305.7 L 632.0,305.4 L 640.0,305.6 L 648.0,306.1 L 656.0,306.5 L 664.0,306.8 L 672.0,307.0 L 680.0,307.2 L 688.0,307.6 L 696.0,308.6 L 704.0,310.3 L 712.0,313.1 L 720.0,317.1 L 728.0,322.3 L 736.0,328.6 L 744.0,335.6 L 752.0,343.1 L 760.0,350.7 L 768.0,357.8 L 776.0,364.0 L 784.0,369.3 L 792.0,373.2 L 800.0,375.9 L 808.0,377.3 L 816.0,377.6 L 824.0,377.1 L 832.0,375.8 L 840.0,373.9 L 848.0,371.4 L 856.0,368.5 L 864.0,365.0 L 872.0,361.0 L 880.0,356.3 L 888.0,351.0 L 896.0,345.1 L 904.0,339.0 L 912.0,332.7 L 920.0,326.6 L 928.0,320.9 L 936.0,316.1 L 944.0,312.2 L 952.0,309.4 L 960.0,307.6" fill="none" stroke="#ffffff" stroke-width="3.6" stroke-dasharray="18 14" stroke-linecap="round" opacity="0.95" class="road-stripes" />
     </g>
 
-    <!-- Animated On / Off Lightbulb Overlay (Girl 1 at cx=193, cy=217) -->
+    <!-- Animated Lightbulb (Girl 1 at cx=193, cy=216): Always ON, Light -> Deep Yellow Glow + Sticks Going In & Out -->
     <g>
-      <!-- OFF dimmed glass state -->
-      <ellipse cx="193" cy="217" rx="12.5" ry="15" fill="#1e293b" class="bulb-off" />
+      <!-- Persistent Light-Yellow Lit Bulb Base (never turns off) -->
+      <circle cx="193" cy="216" r="28" fill="url(#bulbLightGrad)" />
+      <ellipse cx="193" cy="216" rx="11" ry="13" fill="#fef9c3" opacity="0.45" />
 
-      <!-- ON bright glowing bulb + rays -->
-      <g class="bulb-on">
-        <circle cx="193" cy="216" r="34" fill="url(#bulbGlowGrad)" />
-        <ellipse cx="193" cy="216" rx="11.5" ry="13.5" fill="#fef08a" opacity="0.72" />
-        <circle cx="193" cy="215" r="5" fill="#ffffff" opacity="0.92" />
-        <!-- Crisp radiating spark rays (upper & side dome only) -->
-        <g stroke="#fde047" stroke-width="2.2" stroke-linecap="round">
-          <line x1="193" y1="193" x2="193" y2="184" />
-          <line x1="176" y1="199" x2="169" y2="192" />
-          <line x1="210" y1="199" x2="217" y2="192" />
-          <line x1="170" y1="216" x2="161" y2="216" />
-          <line x1="216" y1="216" x2="225" y2="216" />
+      <!-- Pulsing Deep-Yellow Glow Transition -->
+      <g class="bulb-deep">
+        <circle cx="193" cy="216" r="37" fill="url(#bulbDeepGrad)" />
+        <ellipse cx="193" cy="216" rx="11.5" ry="13.5" fill="#fbbf24" opacity="0.68" />
+        <circle cx="193" cy="215" r="5" fill="#fef08a" opacity="0.95" />
+      </g>
+
+      <!-- Outer Glowing Sticks (emerge outward when bulb turns deep yellow, slide back in on light yellow) -->
+      <g stroke="#fbbf24" stroke-width="2.4" stroke-linecap="round">
+        <line x1="193" y1="196" x2="193" y2="185" class="bulb-stick" />
+        <line x1="178" y1="201" x2="170" y2="193" class="bulb-stick" />
+        <line x1="208" y1="201" x2="216" y2="193" class="bulb-stick" />
+        <line x1="173" y1="215" x2="162" y2="215" class="bulb-stick" />
+        <line x1="213" y1="215" x2="224" y2="215" class="bulb-stick" />
+      </g>
+    </g>
+
+    <!-- Animated Girl 3 Holographic UI Panel (tilted cleanly to match panel angle) -->
+    <g>
+      <!-- Interactive Touch Ripple right at Girl 3's fingertip (528, 297) -->
+      <circle cx="528" cy="297" r="7" fill="none" stroke="#67e8f9" stroke-width="1.5" class="ui-ripple" />
+      <circle cx="528" cy="297" r="7" fill="none" stroke="#ffffff" stroke-width="1.1" class="ui-ripple" style="animation-delay: -1.0s;" />
+
+      <!-- Glowing Shimmer inside Main Cyan Panel + Live Text Bars -->
+      <g transform="translate(508, 277) rotate(-10)">
+        <rect x="0" y="0" width="32" height="21" rx="3" fill="#22d3ee" fill-opacity="0.16" stroke="#67e8f9" stroke-width="0.9" class="ui-pill-1" />
+        <rect x="3" y="4" width="22" height="2.4" rx="1.2" fill="#a5f3fc" class="ui-bar" />
+        <rect x="3" y="9" width="16" height="2.4" rx="1.2" fill="#67e8f9" class="ui-bar" style="animation-delay: -0.7s;" />
+      </g>
+
+      <!-- Animated Bottom-Left Cyan Lines -->
+      <g transform="translate(507, 305) rotate(-10)">
+        <rect x="0" y="0" width="26" height="2.5" rx="1.2" fill="#a5f3fc" class="ui-bar" />
+        <rect x="0" y="6" width="20" height="2.5" rx="1.2" fill="#67e8f9" class="ui-bar" style="animation-delay: -0.6s;" />
+        <rect x="0" y="12" width="11" height="2.5" rx="1.2" fill="#a5f3fc" class="ui-bar" style="animation-delay: -1.2s;" />
+      </g>
+
+      <!-- Alternating Luminous Purple & Pink Pills + Bottom-Right Box -->
+      <g transform="translate(554, 274) rotate(-10)">
+        <rect x="-8.5" y="-3.5" width="17" height="7" rx="3" fill="#c084fc" stroke="#ffffff" stroke-width="0.8" class="ui-pill-1" />
+      </g>
+      <g transform="translate(553, 285) rotate(-10)">
+        <rect x="-8.5" y="-3.5" width="17" height="7" rx="3" fill="#f472b6" stroke="#ffffff" stroke-width="0.8" class="ui-pill-2" />
+      </g>
+      <g transform="translate(550, 303) rotate(-10)">
+        <rect x="-8.5" y="-8" width="17" height="16" rx="3" fill="#22d3ee" fill-opacity="0.22" stroke="#67e8f9" stroke-width="0.9" class="ui-pill-1" />
+      </g>
+    </g>
+
+    <!-- Animated Girl 4 White Analytics Tablet (Bar Chart + Pie Chart) -->
+    <g>
+      <!-- 4 Colorful Live Growing Bars tilted cleanly to tablet angle -->
+      <g transform="translate(597, 226) rotate(-9.2)">
+        <rect x="2.5" y="2" width="21.5" height="19.2" rx="1.5" fill="#f8fafc" opacity="0.92" />
+        <line x1="3" y1="20" x2="23" y2="20" stroke="#cbd5e1" stroke-width="0.9" />
+        <rect x="4.0" y="11.5" width="3.3" height="8.5" rx="0.8" fill="#38bdf8" class="tab-bar" />
+        <rect x="8.6" y="7.5" width="3.3" height="12.5" rx="0.8" fill="#fb7185" class="tab-bar" style="animation-delay: -0.45s;" />
+        <rect x="13.2" y="9.0" width="3.3" height="11.0" rx="0.8" fill="#34d399" class="tab-bar" style="animation-delay: -0.9s;" />
+        <rect x="17.8" y="3.5" width="3.3" height="16.5" rx="0.8" fill="#fb923c" class="tab-bar" style="animation-delay: -1.35s;" />
+      </g>
+
+      <!-- Live Spinning Colorful Pie Chart on Bottom Half of Tablet -->
+      <circle cx="617.5" cy="257.5" r="8.2" fill="#f8fafc" />
+      <g transform="translate(617.5, 257.5)">
+        <g class="tab-pie">
+          <!-- Purple 210 deg -->
+          <path d="M 0,0 L 3.75,6.50 A 7.5,7.5 0 1,1 0,-7.5 Z" fill="#818cf8" />
+          <!-- Yellow 85 deg (popped out slightly) -->
+          <path d="M 0.5,-0.5 L 0.5,-8.0 A 7.5,7.5 0 0,1 7.97,-1.15 Z" fill="#facc15" />
+          <!-- Pink 65 deg -->
+          <path d="M 0,0 L 7.47,-0.65 A 7.5,7.5 0 0,1 3.75,6.50 Z" fill="#f472b6" />
         </g>
       </g>
     </g>
